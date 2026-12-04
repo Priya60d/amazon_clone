@@ -19,3 +19,5 @@ I created an Amazon-like shopping website using HTML and CSS.
 
 1. Download this repository
 2. Open the index.html file in your browser
+
+Disclaimer: This is a student learning project. It is not affiliated with Amazon.
